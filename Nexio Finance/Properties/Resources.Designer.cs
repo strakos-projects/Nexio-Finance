@@ -157,5 +157,56 @@ namespace Nexio_Finance.Properties
         public static string FilterByDays => ResourceManager.GetString("FilterByDays", resourceCulture);
         public static string FilterByWeeks => ResourceManager.GetString("FilterByWeeks", resourceCulture);
         public static string FilterByMonths => ResourceManager.GetString("FilterByMonths", resourceCulture);
+
+        // YEARLY OVERVIEW & MONTHLY AVERAGE PROPERTIES
+        public static string AnalysisModeMonthly => ResourceManager.GetString("AnalysisModeMonthly", resourceCulture);
+        public static string AnalysisModeYearly => ResourceManager.GetString("AnalysisModeYearly", resourceCulture);
+        public static string AnalysisAvgPerMonthShort => ResourceManager.GetString("AnalysisAvgPerMonthShort", resourceCulture);
+        public static string AnalysisAvgPerMonthSuffix => ResourceManager.GetString("AnalysisAvgPerMonthSuffix", resourceCulture);
+        public static string AnalysisYearTotalLabel => ResourceManager.GetString("AnalysisYearTotalLabel", resourceCulture);
+        public static string AnalysisTitleMonthly => ResourceManager.GetString("AnalysisTitleMonthly", resourceCulture);
+        public static string AnalysisTitleYearly => ResourceManager.GetString("AnalysisTitleYearly", resourceCulture);
+        public static string AnalysisSubtitleMonthly => ResourceManager.GetString("AnalysisSubtitleMonthly", resourceCulture);
+        public static string AnalysisSubtitleYearlyFull => ResourceManager.GetString("AnalysisSubtitleYearlyFull", resourceCulture);
+        public static string AnalysisSubtitleYearlyActive1 => ResourceManager.GetString("AnalysisSubtitleYearlyActive1", resourceCulture);
+        public static string AnalysisSubtitleYearlyActiveFew => ResourceManager.GetString("AnalysisSubtitleYearlyActiveFew", resourceCulture);
+        public static string AnalysisSubtitleYearlyActiveMany => ResourceManager.GetString("AnalysisSubtitleYearlyActiveMany", resourceCulture);
+        public static string AnalysisSubtitleYearlyAvgFull => ResourceManager.GetString("AnalysisSubtitleYearlyAvgFull", resourceCulture);
+        public static string AnalysisSubtitleYearlyAvgActive1 => ResourceManager.GetString("AnalysisSubtitleYearlyAvgActive1", resourceCulture);
+        public static string AnalysisSubtitleYearlyAvgActiveFew => ResourceManager.GetString("AnalysisSubtitleYearlyAvgActiveFew", resourceCulture);
+        public static string AnalysisSubtitleYearlyAvgActiveMany => ResourceManager.GetString("AnalysisSubtitleYearlyAvgActiveMany", resourceCulture);
+        public static string AnalysisSubtitleYearlyEmpty => ResourceManager.GetString("AnalysisSubtitleYearlyEmpty", resourceCulture);
+        public static string AnalysisPrevMonthTooltip => ResourceManager.GetString("AnalysisPrevMonthTooltip", resourceCulture);
+        public static string AnalysisNextMonthTooltip => ResourceManager.GetString("AnalysisNextMonthTooltip", resourceCulture);
+        public static string AnalysisPrevYearTooltip => ResourceManager.GetString("AnalysisPrevYearTooltip", resourceCulture);
+        public static string AnalysisNextYearTooltip => ResourceManager.GetString("AnalysisNextYearTooltip", resourceCulture);
+        public static string AnalysisAvgToggleTooltipOff => ResourceManager.GetString("AnalysisAvgToggleTooltipOff", resourceCulture);
+        public static string AnalysisAvgToggleTooltipOn => ResourceManager.GetString("AnalysisAvgToggleTooltipOn", resourceCulture);
+        public static string AnalysisVsPrevMonth => ResourceManager.GetString("AnalysisVsPrevMonth", resourceCulture);
+        public static string AnalysisVsPrevYear => ResourceManager.GetString("AnalysisVsPrevYear", resourceCulture);
+        public static string AnalysisNoPrevYearData => ResourceManager.GetString("AnalysisNoPrevYearData", resourceCulture);
+        public static string AnalysisNoDataMonth => ResourceManager.GetString("AnalysisNoDataMonth", resourceCulture);
+        public static string AnalysisNoDataYear => ResourceManager.GetString("AnalysisNoDataYear", resourceCulture);
+        public static string AnalysisExpenseDetailYearly => ResourceManager.GetString("AnalysisExpenseDetailYearly", resourceCulture);
+        public static string AnalysisExpenseDetailAvg => ResourceManager.GetString("AnalysisExpenseDetailAvg", resourceCulture);
+        public static string AnalysisCashflowYearlyTitle => ResourceManager.GetString("AnalysisCashflowYearlyTitle", resourceCulture);
+        public static string AnalysisCashflowYearlySubtitle => ResourceManager.GetString("AnalysisCashflowYearlySubtitle", resourceCulture);
+        public static string AnalysisCashflowMonthlySubtitle => ResourceManager.GetString("AnalysisCashflowMonthlySubtitle", resourceCulture);
+        public static string AnalysisDonutIncomeBadge => ResourceManager.GetString("AnalysisDonutIncomeBadge", resourceCulture);
+        public static string AnalysisDonutExpenseBadge => ResourceManager.GetString("AnalysisDonutExpenseBadge", resourceCulture);
+        public static string AnalysisDonutIncomeAvgBadge => ResourceManager.GetString("AnalysisDonutIncomeAvgBadge", resourceCulture);
+        public static string AnalysisDonutExpenseAvgBadge => ResourceManager.GetString("AnalysisDonutExpenseAvgBadge", resourceCulture);
+        public static string AnalysisDonutYearLabel => ResourceManager.GetString("AnalysisDonutYearLabel", resourceCulture);
+        public static string AnalysisDonutAvgLabel => ResourceManager.GetString("AnalysisDonutAvgLabel", resourceCulture);
+        public static string AnalysisDonutYearSub => ResourceManager.GetString("AnalysisDonutYearSub", resourceCulture);
+        public static string AnalysisDrillDownSubYearly => ResourceManager.GetString("AnalysisDrillDownSubYearly", resourceCulture);
+        public static string AnalysisDrillDownSubAvg => ResourceManager.GetString("AnalysisDrillDownSubAvg", resourceCulture);
+        public static string AnalysisDrillDownSubMonthly => ResourceManager.GetString("AnalysisDrillDownSubMonthly", resourceCulture);
+        public static string AnalysisIncomeDonutSubMonthly => ResourceManager.GetString("AnalysisIncomeDonutSubMonthly", resourceCulture);
+        public static string AnalysisIncomeDonutSubYearly => ResourceManager.GetString("AnalysisIncomeDonutSubYearly", resourceCulture);
+        public static string AnalysisIncomeDonutSubAvg => ResourceManager.GetString("AnalysisIncomeDonutSubAvg", resourceCulture);
+        public static string AnalysisExpenseDonutSubDefault => ResourceManager.GetString("AnalysisExpenseDonutSubDefault", resourceCulture);
+        public static string AnalysisExpenseDonutSubAvg => ResourceManager.GetString("AnalysisExpenseDonutSubAvg", resourceCulture);
+        public static string FilterSelectedYear => ResourceManager.GetString("FilterSelectedYear", resourceCulture);
     }
 }

@@ -157,4 +157,55 @@
     <data name="FilterByDays" xml:space="preserve"><value>Po dnech</value></data>
     <data name="FilterByWeeks" xml:space="preserve"><value>Po týdnech</value></data>
     <data name="FilterByMonths" xml:space="preserve"><value>Po měsících</value></data>
+
+    <!-- ROČNÍ PŘEHLED A MĚSÍČNÍ PRŮMĚR -->
+    <data name="AnalysisModeMonthly" xml:space="preserve"><value>Měsíc</value></data>
+    <data name="AnalysisModeYearly" xml:space="preserve"><value>Rok</value></data>
+    <data name="AnalysisAvgPerMonthShort" xml:space="preserve"><value>Ø / měsíc</value></data>
+    <data name="AnalysisAvgPerMonthSuffix" xml:space="preserve"><value>/ měs.</value></data>
+    <data name="AnalysisYearTotalLabel" xml:space="preserve"><value>Celkem za {0}</value></data>
+    <data name="AnalysisTitleMonthly" xml:space="preserve"><value>Finanční analýza — {0} {1}</value></data>
+    <data name="AnalysisTitleYearly" xml:space="preserve"><value>Finanční analýza — Rok {0}</value></data>
+    <data name="AnalysisSubtitleMonthly" xml:space="preserve"><value>Přehled cashflow, kategorií a vývoje majetku</value></data>
+    <data name="AnalysisSubtitleYearlyFull" xml:space="preserve"><value>Roční souhrn • průměr z 12 měsíců</value></data>
+    <data name="AnalysisSubtitleYearlyActive1" xml:space="preserve"><value>Roční souhrn • průměr z 1 aktivního měsíce</value></data>
+    <data name="AnalysisSubtitleYearlyActiveFew" xml:space="preserve"><value>Roční souhrn • průměr ze {0} aktivních měsíců</value></data>
+    <data name="AnalysisSubtitleYearlyActiveMany" xml:space="preserve"><value>Roční souhrn • průměr z {0} aktivních měsíců</value></data>
+    <data name="AnalysisSubtitleYearlyAvgFull" xml:space="preserve"><value>Zobrazen měsíční průměr • z 12 měsíců</value></data>
+    <data name="AnalysisSubtitleYearlyAvgActive1" xml:space="preserve"><value>Zobrazen měsíční průměr • z 1 aktivního měsíce</value></data>
+    <data name="AnalysisSubtitleYearlyAvgActiveFew" xml:space="preserve"><value>Zobrazen měsíční průměr • ze {0} aktivních měsíců</value></data>
+    <data name="AnalysisSubtitleYearlyAvgActiveMany" xml:space="preserve"><value>Zobrazen měsíční průměr • z {0} aktivních měsíců</value></data>
+    <data name="AnalysisSubtitleYearlyEmpty" xml:space="preserve"><value>Roční souhrn • žádná data v roce {0}</value></data>
+    <data name="AnalysisPrevMonthTooltip" xml:space="preserve"><value>Předchozí měsíc</value></data>
+    <data name="AnalysisNextMonthTooltip" xml:space="preserve"><value>Další měsíc</value></data>
+    <data name="AnalysisPrevYearTooltip" xml:space="preserve"><value>Předchozí rok</value></data>
+    <data name="AnalysisNextYearTooltip" xml:space="preserve"><value>Další rok</value></data>
+    <data name="AnalysisAvgToggleTooltipOff" xml:space="preserve"><value>Přepnout hodnoty na měsíční průměr</value></data>
+    <data name="AnalysisAvgToggleTooltipOn" xml:space="preserve"><value>Zobrazen měsíční průměr — kliknutím vrátíte roční souhrn</value></data>
+    <data name="AnalysisVsPrevMonth" xml:space="preserve"><value>vs min. m.</value></data>
+    <data name="AnalysisVsPrevYear" xml:space="preserve"><value>vs {0}</value></data>
+    <data name="AnalysisNoPrevYearData" xml:space="preserve"><value>Bez dat {0}</value></data>
+    <data name="AnalysisNoDataMonth" xml:space="preserve"><value>Žádná data ve vybraném měsíci</value></data>
+    <data name="AnalysisNoDataYear" xml:space="preserve"><value>Žádná data ve vybraném roce</value></data>
+    <data name="AnalysisExpenseDetailYearly" xml:space="preserve"><value>Roční výdaje dle hlavních kategorií</value></data>
+    <data name="AnalysisExpenseDetailAvg" xml:space="preserve"><value>Průměrné měsíční výdaje dle kategorií</value></data>
+    <data name="AnalysisCashflowYearlyTitle" xml:space="preserve"><value>Měsíční cashflow — Rok {0}</value></data>
+    <data name="AnalysisCashflowYearlySubtitle" xml:space="preserve"><value>Měsíční průběh roku {0} s vyznačeným průměrem (kliknutím na měsíc otevřete jeho detail)</value></data>
+    <data name="AnalysisCashflowMonthlySubtitle" xml:space="preserve"><value>Měsíční srovnání příjmů, výdajů a čistého cashflow (kliknutím na měsíc přepnete detail nahoře)</value></data>
+    <data name="AnalysisDonutIncomeBadge" xml:space="preserve"><value>PŘÍJMY</value></data>
+    <data name="AnalysisDonutExpenseBadge" xml:space="preserve"><value>NÁKLADY</value></data>
+    <data name="AnalysisDonutIncomeAvgBadge" xml:space="preserve"><value>Ø PŘÍJMY / MĚS.</value></data>
+    <data name="AnalysisDonutExpenseAvgBadge" xml:space="preserve"><value>Ø NÁKLADY / MĚS.</value></data>
+    <data name="AnalysisDonutYearLabel" xml:space="preserve"><value>ROK {0}</value></data>
+    <data name="AnalysisDonutAvgLabel" xml:space="preserve"><value>Ø / MĚSÍC</value></data>
+    <data name="AnalysisDonutYearSub" xml:space="preserve"><value>Rok: {0}</value></data>
+    <data name="AnalysisDrillDownSubYearly" xml:space="preserve"><value>Roční podkategorie: {0}</value></data>
+    <data name="AnalysisDrillDownSubAvg" xml:space="preserve"><value>Ø měsíční podkategorie: {0}</value></data>
+    <data name="AnalysisDrillDownSubMonthly" xml:space="preserve"><value>Detail podkategorií: {0}</value></data>
+    <data name="AnalysisIncomeDonutSubMonthly" xml:space="preserve"><value>Rozložení příjmů podle hlavních kategorií</value></data>
+    <data name="AnalysisIncomeDonutSubYearly" xml:space="preserve"><value>Roční rozložení příjmů podle kategorií</value></data>
+    <data name="AnalysisIncomeDonutSubAvg" xml:space="preserve"><value>Průměrné měsíční příjmy podle kategorií</value></data>
+    <data name="AnalysisExpenseDonutSubDefault" xml:space="preserve"><value>Kliknutím na kategorii zobrazíte podkategorie</value></data>
+    <data name="AnalysisExpenseDonutSubAvg" xml:space="preserve"><value>Průměrné měsíční výdaje • klikněte pro detail</value></data>
+    <data name="FilterSelectedYear" xml:space="preserve"><value>Vybraný rok</value></data>
 </root>
